@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+<listeners>
+<listener class-name ="com.sample.Transform"/>
+</listeners>
+  <test name="test">
+  <parameter name= "browser" value= "edge"/>
+  <parameter name="gender" value="Male"></parameter>
+  <parameter name="gender1" value="Female"></parameter>
+
+    <classes>
+      <class name="com.sample.Test123"/>
+    </classes>
+  </test> 
+</suite> <!-- Suite -->
